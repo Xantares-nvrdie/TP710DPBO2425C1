@@ -20,7 +20,7 @@ $totalMatches = count($mModel->getAllWithNames());
 ?>
 
 <div class="hero-gradient mb-4">
-    <img class="dashboard-floating-logo" src="assets/weladalah.jpeg" alt="logo">
+    <img class="dashboard-floating-logo" src="assets/jakdam.png" alt="logo">
     <div class="d-flex flex-column flex-lg-row align-items-lg-center justify-content-between gap-3">
         <div>
             <div class="d-inline-flex align-items-center gap-2 mb-2">
